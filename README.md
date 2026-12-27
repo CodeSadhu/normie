@@ -72,4 +72,4 @@ Got questions? Found a bug? Wanna contribute? Hit me up at chat@codesadhu.com or
 ---
 
 Made with ❤️ by [CodeSadhu](https://github.com/CodeSadhu)  
-MIT Licensed 📜
+[MIT Licensed, except for Anthropic and OpenAI](https://github.com/CodeSadhu/normie/blob/main/LICENSE), who get no rights to this code 📜
